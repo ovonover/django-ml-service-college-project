@@ -1,0 +1,5 @@
+pytest
+httpx
+jupyterlab
+notebook
+ipykernel
